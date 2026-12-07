@@ -1,0 +1,5 @@
+# Registry signing keys and publisher tokens never belong in this repo
+*.pem
+*.hex
+.mcpregistry_*
+mcp-publisher.exe

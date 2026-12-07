@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.send-mcp/send-mcp",
+  "title": "Send MCP",
+  "description": "Cold email infrastructure for Claude: send from real mailboxes, read replies, honour opt-outs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://send-mcp.com",
+  "repository": {
+    "url": "https://github.com/SolventLife/send-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.send-mcp.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by your Send MCP API key (smcp_live_...), created in the Send MCP portal",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
