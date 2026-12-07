@@ -63,4 +63,14 @@ claude mcp add --transport http --scope user send-mcp https://api.send-mcp.com/m
 
 See the [Acceptable Use Policy](https://send-mcp.com/legal/acceptable-use) and [Terms](https://send-mcp.com/legal/terms).
 
+## Guides
+
+- [Claude for cold email: complete setup guide](https://send-mcp.com/blog/claude-cold-email-setup-guide)
+- [How to connect Claude to email: 6 ways compared](https://send-mcp.com/blog/how-to-connect-claude-to-email)
+- [Email MCP server comparison: the best MCP servers for sending email](https://send-mcp.com/blog/best-mcp-servers-for-sending-email)
+- [How many cold emails per day per domain?](https://send-mcp.com/blog/emails-per-day-per-domain-cold-outreach)
+- [SPF, DKIM and DMARC setup for cold email](https://send-mcp.com/blog/spf-dkim-dmarc-setup-for-cold-email)
+- [Best cold email providers, ranked](https://send-mcp.com/blog/best-cold-email-providers)
+- [All guides](https://send-mcp.com/blog)
+
 Send MCP is independent and not affiliated with, endorsed by or sponsored by Anthropic, PBC. Claude is a trademark of Anthropic, PBC.
