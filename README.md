@@ -1,4 +1,6 @@
 # Send MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-solventlife-send-mcp-a6decc7a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-solventlife-send-mcp-a6decc7a)
+
 
 Cold email infrastructure for Claude. Buy sending domains and mailboxes, connect them to your own Claude over the Model Context Protocol, and let Claude send the outreach you approve, read replies and handle opt-outs.
 
